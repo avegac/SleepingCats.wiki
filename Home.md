@@ -7,3 +7,4 @@ Sleeping Cats es un juego basado en el famoso juego de mesa lógico Rush Hour. E
 # Índice
 
 - [Cómo jugar](https://github.com/avegac/SleepingCats/wiki/C%C3%B3mo-jugar)
+- [Correcciones y mejoras en proceso](https://github.com/avegac/SleepingCats/wiki/Mejoras-en-proceso)
