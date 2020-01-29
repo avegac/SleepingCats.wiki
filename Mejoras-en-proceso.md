@@ -2,6 +2,7 @@
 - Corregir la detección de click y movimiento en los bloques verticales, que a veces no detecta las coordenadas correctamente.
 
 ## Mejoras
+- Añadir más niveles al juego.
 - Añadir música ambiente al juego.
 - Añadir sonidos de interacción con las opciones del menú.
 - Cambiar los bloques de los sprites por imágenes de gatos y un pájaro (en proceso de ilustración).
