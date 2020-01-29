@@ -1,0 +1,1 @@
+Bienvenido a la wiki de Sleeping Cats, un juego creado por Alba Vega Calzado.
